@@ -143,6 +143,37 @@
       color: var(--muted);
       opacity: 0.7;
     }
+
+    .contact-card {
+      margin-top: 0.75rem;
+      padding: 1.25rem;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 0.75rem;
+      text-align: left;
+    }
+
+    .contact-card h2 {
+      font-size: 0.75rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: 0.75rem;
+    }
+
+    .contact-card a {
+      display: block;
+      color: var(--accent);
+      text-decoration: none;
+      font-size: 0.95rem;
+      line-height: 2;
+      transition: color 0.2s;
+    }
+
+    .contact-card a:hover {
+      color: var(--accent-hover);
+    }
   </style>
 </head>
 <body>
@@ -154,9 +185,14 @@
     <p class="bio">Learning to build with AI, one project at a time.</p>
     <nav aria-label="Links">
       <a href="#">Portfolio</a>
-      <a href="#">GitHub</a>
-      <a href="#">Contact</a>
+      <a href="https://github.com/mattybain">GitHub</a>
+      <a href="#contact">Contact</a>
     </nav>
+    <section id="contact" class="contact-card">
+      <h2>Get in touch</h2>
+      <a href="mailto:bmattyain@gmail.com">bmattyain@gmail.com</a>
+      <a href="https://github.com/mattybain">github.com/mattybain</a>
+    </section>
     <footer>&copy; 2026 Matty</footer>
   </main>
 </body>
