@@ -111,6 +111,32 @@
       outline-offset: 2px;
     }
 
+    .btn-university {
+      display: block;
+      margin-top: 0.75rem;
+      margin-bottom: 1rem;
+      padding: 0.875rem 1.25rem;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 0.75rem;
+      color: var(--text);
+      text-decoration: none;
+      font-weight: 500;
+      transition: border-color 0.2s, background 0.2s, color 0.2s, transform 0.15s;
+    }
+
+    .btn-university:hover {
+      border-color: rgba(108, 158, 255, 0.35);
+      background: rgba(108, 158, 255, 0.08);
+      color: var(--accent-hover);
+      transform: translateY(-1px);
+    }
+
+    .btn-university:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 2px;
+    }
+
     footer {
       margin-top: 2.5rem;
       font-size: 0.8rem;
@@ -124,6 +150,7 @@
     <div class="avatar" aria-hidden="true">M</div>
     <h1>Matthew Bain Liversage</h1>
     <p class="credential">University of Pretoria Graduate</p>
+    <a class="btn-university" href="university.html">About the University of Pretoria</a>
     <p class="bio">Learning to build with AI, one project at a time.</p>
     <nav aria-label="Links">
       <a href="#">Portfolio</a>

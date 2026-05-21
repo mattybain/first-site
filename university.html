@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>University of Pretoria</title>
+  <style>
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    :root {
+      --bg: #0f1117;
+      --surface: #1a1d27;
+      --text: #e8eaef;
+      --muted: #8b92a8;
+      --accent: #6c9eff;
+      --accent-hover: #8ab4ff;
+      --border: rgba(255, 255, 255, 0.08);
+    }
+
+    html {
+      font-size: 16px;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    body {
+      min-height: 100vh;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      background: linear-gradient(180deg, #0a1628 0%, #000000 100%);
+      color: var(--text);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 2rem;
+      line-height: 1.6;
+    }
+
+    main {
+      max-width: 32rem;
+      width: 100%;
+      text-align: center;
+    }
+
+    h1 {
+      font-size: 1.75rem;
+      font-weight: 600;
+      letter-spacing: -0.03em;
+      margin-bottom: 1.25rem;
+    }
+
+    .description {
+      color: var(--muted);
+      font-size: 1.05rem;
+      text-align: left;
+      margin-bottom: 2rem;
+    }
+
+    .description p + p {
+      margin-top: 1rem;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 0.875rem 1.25rem;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 0.75rem;
+      color: var(--text);
+      text-decoration: none;
+      font-weight: 500;
+      transition: border-color 0.2s, background 0.2s, color 0.2s, transform 0.15s;
+    }
+
+    .btn:hover {
+      border-color: rgba(108, 158, 255, 0.35);
+      background: rgba(108, 158, 255, 0.08);
+      color: var(--accent-hover);
+      transform: translateY(-1px);
+    }
+
+    .btn:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 2px;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>University of Pretoria</h1>
+    <div class="description">
+      <p>
+        The University of Pretoria (UP), founded in 1908, is a leading public research university in Pretoria, South Africa. Known locally as “Tuks,” it is one of the country’s largest universities and offers a wide range of undergraduate and postgraduate programmes across its campuses.
+      </p>
+      <p>
+        UP is recognised for strong research output, diverse student life, and its role in training graduates who contribute across business, engineering, health sciences, law, and the humanities in South Africa and beyond.
+      </p>
+    </div>
+    <a class="btn" href="index.html">Back to home</a>
+  </main>
+</body>
+</html>
